@@ -91,7 +91,7 @@
 
   <p align="center">
     <!-- phrase-start -->
-      Change your thoughts and you change your world.
+      Every day may not be good, but there's something good in every day.
     <!-- phrase-end -->
   </p>
 
